@@ -293,7 +293,6 @@ h1 {
   position: absolute;
   top: -7px;
   z-index: 1;
-  background: var(--cream);
   padding: 0 8px;
   font-size: 17px;
   color: var(--maroon-soft);
